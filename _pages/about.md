@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: "Swarthmore College | Mathematics & Linguistics"
+subtitle: "Swarthmore College | Mathematics & CS & Linguistics"
 
 profile:
   align: right
