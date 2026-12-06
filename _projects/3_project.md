@@ -1,18 +1,17 @@
 ---
 layout: page
 title: Turkish–English Hybrid Machine Translation
-description: Combining rule-based morphology and neural machine translation
+description: Linguistic structure and low-resource machine translation
 importance: 3
 category: research
 ---
 
 ## Overview
 
-This ongoing research project, supervised by Professor Jonathan Washington at Swarthmore College, explores hybrid approaches to Turkish–English machine translation.
+What does it take to build machine translation systems that respect linguistic structure, particularly when language resources are limited?
 
-The project compares rule-based, neural, and hybrid machine translation systems, with particular attention to Turkish morphological complexity.
+Morphologically rich languages such as Turkish raise important questions about how computational approaches can account for linguistic complexity.
 
-My current work includes investigating morphological analyzer coverage, diagnosing unknown word forms, and exploring neural language modeling approaches.
+This ongoing research explores the intersection of linguistic knowledge and machine translation, with broader implications for language technologies beyond high-resource settings.
 
-**Status:** Ongoing research
-  
+*Research supervised by Professor Jonathan Washington at Swarthmore College.*
