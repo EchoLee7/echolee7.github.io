@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Generalizing Boundary
-description: Generalization and exception handling in language models
+description: Generalization and the limits of LLM reasoning
 importance: 1
 category: research
 ---
