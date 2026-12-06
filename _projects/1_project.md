@@ -8,9 +8,8 @@ category: research
 
 ## Overview
 
-This ongoing research investigates how large language models generalize from linguistic patterns, handle exceptions, and represent information in structured, formal settings.
+I am obsessed with the question: How do large language models distinguish generalizable patterns from exceptional cases?
 
-The broader goal is to better understand the capabilities and limitations of language models when moving beyond familiar examples.
+This research investigates the boundaries of generalization across language-model problems, with a broader interest in what enables reliable reasoning beyond familiar examples.
 
-**Status:** Ongoing research
-  
+
