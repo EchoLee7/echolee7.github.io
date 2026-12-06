@@ -1,16 +1,16 @@
 ---
 layout: page
 title: PILOT / FORECAST
-description: Evaluating LLM reliability on forward-looking financial language
+description: Semantic reliability in financial language understanding
 importance: 2
 category: research
 ---
 
 ## Overview
 
-This ongoing research examines the reliability of large language models in identifying and interpreting forward-looking statements in financial disclosures.
+How reliably can language models interpret statements about the future when meaning depends on context and uncertainty?
 
-The project focuses on how linguistic nuances, including modality and expressions of uncertainty, affect the consistency and accuracy of language model classifications.
+Financial communication presents a particularly interesting challenge for language understanding, where subtle distinctions in meaning can carry significant implications.
 
-**Status:** Ongoing research
-  
+This ongoing research explores broader questions of semantic reliability and the limits of language-model interpretation.
+
