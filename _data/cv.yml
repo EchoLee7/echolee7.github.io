@@ -90,6 +90,7 @@ cv:
       - label: Formalisms
         details: "Lean, PDDL"
 
+   
     Languages:
-      - label: Languages
-        details: "Mandarin Chinese, English, Japanese"
+      - name: Spoken
+        summary: "Mandarin Chinese, English, Japanese"
